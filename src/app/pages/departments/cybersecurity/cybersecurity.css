@@ -1,0 +1,159 @@
+.cybersecurity-container {
+  min-height: 100vh;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, var(--primary-color) 0%, #2a3754 100%);
+  color: var(--accent-color);
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.hero-section h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  font-weight: 300;
+  color: var(--accent-color);
+}
+
+.hero-section p {
+  font-size: 1.3rem;
+  opacity: 0.9;
+  color: var(--secondary-color);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.overview-section,
+.skills-section,
+.projects-section,
+.join-section {
+  padding: 4rem 0;
+}
+
+.overview-section {
+  background: var(--light-bg);
+}
+
+.overview-section h2,
+.skills-section h2,
+.projects-section h2,
+.join-section h2 {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.overview-section p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+  text-align: justify;
+  color: var(--text-color);
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.skill-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-left: 4px solid var(--secondary-color);
+}
+
+.skill-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow);
+}
+
+.skill-card mat-icon {
+  color: var(--secondary-color);
+  font-size: 2rem;
+  width: 2rem;
+  height: 2rem;
+}
+
+.projects-section {
+  background: var(--light-bg);
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.project-card {
+  transition: transform 0.3s ease;
+  border-top: 4px solid var(--secondary-color);
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.technologies {
+  margin-top: 1rem;
+}
+
+.technologies mat-chip {
+  background-color: rgba(236, 105, 27, 0.1);
+  color: var(--secondary-color);
+  margin-right: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.join-section {
+  text-align: center;
+  background: linear-gradient(135deg, var(--accent-color) 0%, var(--light-bg) 100%);
+}
+
+.join-section p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  color: var(--text-color);
+}
+
+.join-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.join-buttons button {
+  min-width: 200px;
+}
+
+.join-buttons .mat-mdc-raised-button {
+  background-color: var(--secondary-color) !important;
+  color: var(--accent-color) !important;
+}
+
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 2.5rem;
+  }
+
+  .skills-grid,
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .join-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+}

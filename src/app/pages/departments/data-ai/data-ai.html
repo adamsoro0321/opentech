@@ -1,0 +1,96 @@
+<div class="department-container">
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-content">
+      <mat-icon class="hero-icon">psychology</mat-icon>
+      <h1>Data & Intelligence Artificielle</h1>
+      <p>
+        Révolutionnez les solutions technologiques avec l'intelligence artificielle, le machine
+        learning et l'analyse de données
+      </p>
+    </div>
+  </section>
+
+  <!-- Description Section -->
+  <section class="description-section">
+    <div class="container">
+      <h2>À propos de notre département</h2>
+      <p>
+        Notre département Data & IA se consacre à l'exploration et au développement des technologies
+        d'intelligence artificielle et d'analyse de données. Nous formons les talents de demain aux
+        techniques les plus avancées du domaine.
+      </p>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <mat-icon>group</mat-icon>
+          <h3>50+</h3>
+          <p>Étudiants formés</p>
+        </div>
+        <div class="stat-card">
+          <mat-icon>assignment</mat-icon>
+          <h3>15</h3>
+          <p>Projets réalisés</p>
+        </div>
+        <div class="stat-card">
+          <mat-icon>business</mat-icon>
+          <h3>8</h3>
+          <p>Partenaires</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills-section">
+    <div class="container">
+      <h2>Compétences développées</h2>
+      <div class="skills-grid">
+        @for (skill of skills; track skill) {
+        <div class="skill-card">
+          <mat-icon>check_circle</mat-icon>
+          <span>{{ skill }}</span>
+        </div>
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects-section">
+    <div class="container">
+      <h2>Projets phares</h2>
+      <div class="projects-grid">
+        @for (project of projects; track project.title) {
+        <mat-card class="project-card">
+          <mat-card-header>
+            <mat-card-title>{{ project.title }}</mat-card-title>
+          </mat-card-header>
+          <mat-card-content>
+            <p>{{ project.description }}</p>
+            <div class="technologies">
+              @for (tech of project.technologies; track tech) {
+              <span class="tech-tag">{{ tech }}</span>
+              }
+            </div>
+          </mat-card-content>
+        </mat-card>
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Rejoignez notre département</h2>
+      <p>Développez vos compétences en IA et participez aux projets innovants</p>
+      <div class="cta-buttons">
+        <a mat-raised-button color="primary" routerLink="/programs/academy">
+          S'inscrire à l'Academy
+        </a>
+        <a mat-stroked-button routerLink="/contact"> Nous contacter </a>
+      </div>
+    </div>
+  </section>
+</div>

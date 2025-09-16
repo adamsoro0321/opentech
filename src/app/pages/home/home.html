@@ -1,0 +1,151 @@
+<div class="home-container">
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1 class="hero-title">OpenTech</h1>
+        <h2 class="hero-subtitle">Catalyseur de l'éclosion technologique en Afrique</h2>
+        <p class="hero-description">
+          Une association dédiée à la promotion des technologies émergentes, à la formation des
+          jeunes et à la création d'un écosystème technologique dynamique et inclusif.
+        </p>
+        <div class="hero-actions">
+          <a mat-raised-button color="primary" routerLink="/programs/academy" class="cta-button">
+            Rejoindre l'Academy
+          </a>
+          <a mat-stroked-button routerLink="/about" class="secondary-button"> En savoir plus </a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="floating-elements">
+          <div class="floating-card" style="--delay: 0s">
+            <mat-icon>code</mat-icon>
+          </div>
+          <div class="floating-card" style="--delay: 0.5s">
+            <mat-icon>psychology</mat-icon>
+          </div>
+          <div class="floating-card" style="--delay: 1s">
+            <mat-icon>rocket_launch</mat-icon>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission Section -->
+  <section class="mission-section">
+    <div class="container">
+      <h2 class="section-title">Notre Mission</h2>
+      <div class="mission-grid">
+        <div class="mission-card">
+          <mat-icon class="mission-icon">eco</mat-icon>
+          <h3>Assainir</h3>
+          <p>Créer un environnement technologique sain, collaboratif et propice à l'innovation</p>
+        </div>
+        <div class="mission-card">
+          <mat-icon class="mission-icon">trending_up</mat-icon>
+          <h3>Favoriser</h3>
+          <p>
+            L'émergence d'un écosystème dynamique où les talents tech peuvent s'exprimer et
+            collaborer
+          </p>
+        </div>
+        <div class="mission-card">
+          <mat-icon class="mission-icon">school</mat-icon>
+          <h3>Former</h3>
+          <p>Offrir des opportunités de formation, partage et expérimentation pour tous</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Departments Section -->
+  <section class="departments-section">
+    <div class="container">
+      <h2 class="section-title">Nos Départements</h2>
+      <div class="departments-grid">
+        @for (dept of departments; track dept.title) {
+        <mat-card class="department-card" [style.border-left-color]="dept.color">
+          <mat-card-header>
+            <mat-icon [style.color]="dept.color" class="department-icon">{{ dept.icon }}</mat-icon>
+            <mat-card-title>{{ dept.title }}</mat-card-title>
+          </mat-card-header>
+          <mat-card-content>
+            <p>{{ dept.description }}</p>
+          </mat-card-content>
+          <mat-card-actions>
+            <a mat-button [routerLink]="dept.route" [style.color]="dept.color">
+              Découvrir
+              <mat-icon>arrow_forward</mat-icon>
+            </a>
+          </mat-card-actions>
+        </mat-card>
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs Section -->
+  <section class="programs-section">
+    <div class="container">
+      <h2 class="section-title">Nos Programmes</h2>
+      <div class="programs-grid">
+        @for (program of programs; track program.title) {
+        <mat-card class="program-card">
+          <mat-card-header>
+            <mat-icon class="program-icon">{{ program.icon }}</mat-icon>
+            <mat-card-title>{{ program.title }}</mat-card-title>
+          </mat-card-header>
+          <mat-card-content>
+            <p>{{ program.description }}</p>
+          </mat-card-content>
+          <mat-card-actions>
+            <a mat-raised-button color="accent" [routerLink]="program.route"> Participer </a>
+          </mat-card-actions>
+        </mat-card>
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- Values Section -->
+  <section class="values-section">
+    <div class="container">
+      <h2 class="section-title">Nos Valeurs</h2>
+      <div class="values-grid">
+        <div class="value-item">
+          <mat-icon>lightbulb</mat-icon>
+          <h3>Innovation</h3>
+          <p>Encourager la créativité et la recherche de solutions nouvelles</p>
+        </div>
+        <div class="value-item">
+          <mat-icon>people</mat-icon>
+          <h3>Collaboration</h3>
+          <p>Bâtir une communauté forte et solidaire</p>
+        </div>
+        <div class="value-item">
+          <mat-icon>accessibility</mat-icon>
+          <h3>Accessibilité</h3>
+          <p>Rendre la technologie ouverte et utile à tous</p>
+        </div>
+        <div class="value-item">
+          <mat-icon>track_changes</mat-icon>
+          <h3>Impact</h3>
+          <p>Développer des initiatives qui contribuent au progrès social et économique</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Rejoignez la communauté OpenTech</h2>
+      <p>Participez à la construction de l'écosystème technologique de demain en Afrique</p>
+      <div class="cta-buttons">
+        <a mat-raised-button color="primary" routerLink="/register"> S'inscrire maintenant </a>
+        <a mat-stroked-button routerLink="/contact"> Nous contacter </a>
+      </div>
+    </div>
+  </section>
+</div>

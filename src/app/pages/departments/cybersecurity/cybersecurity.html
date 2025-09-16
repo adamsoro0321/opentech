@@ -1,0 +1,81 @@
+<div class="cybersecurity-container">
+  <section class="hero-section">
+    <div class="container">
+      <h1>Cybersécurité</h1>
+      <p>Protection et défense des systèmes d'information</p>
+    </div>
+  </section>
+
+  <section class="overview-section">
+    <div class="container">
+      <h2>Vue d'ensemble</h2>
+      <p>
+        Le département Cybersécurité d'OpenTech se concentre sur la protection des infrastructures
+        numériques, la formation aux bonnes pratiques de sécurité et le développement de solutions
+        de défense adaptées au contexte africain.
+      </p>
+      <p>
+        Dans un monde de plus en plus connecté, la cybersécurité est devenue un enjeu majeur pour
+        les entreprises et les organisations. Notre équipe développe des compétences et des outils
+        pour anticiper, détecter et répondre aux menaces cybernétiques.
+      </p>
+    </div>
+  </section>
+
+  <section class="skills-section">
+    <div class="container">
+      <h2>Compétences Développées</h2>
+      <div class="skills-grid">
+        <mat-card *ngFor="let skill of skills" class="skill-card">
+          <mat-card-header>
+            <mat-icon mat-card-avatar>{{ skill.icon }}</mat-icon>
+            <mat-card-title>{{ skill.name }}</mat-card-title>
+          </mat-card-header>
+          <mat-card-content>
+            <p>{{ skill.description }}</p>
+          </mat-card-content>
+        </mat-card>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects-section">
+    <div class="container">
+      <h2>Projets en Cours</h2>
+      <div class="projects-grid">
+        <mat-card *ngFor="let project of projects" class="project-card">
+          <mat-card-header>
+            <mat-card-title>{{ project.title }}</mat-card-title>
+            <mat-card-subtitle>Status: {{ project.status }}</mat-card-subtitle>
+          </mat-card-header>
+          <mat-card-content>
+            <p>{{ project.description }}</p>
+            <div class="technologies">
+              <mat-chip-set>
+                <mat-chip *ngFor="let tech of project.technologies">{{ tech }}</mat-chip>
+              </mat-chip-set>
+            </div>
+          </mat-card-content>
+          <mat-card-actions>
+            <button mat-button color="primary">En savoir plus</button>
+            <button mat-button>Contribuer</button>
+          </mat-card-actions>
+        </mat-card>
+      </div>
+    </div>
+  </section>
+
+  <section class="join-section">
+    <div class="container">
+      <h2>Rejoignez-nous</h2>
+      <p>
+        Passionné(e) par la cybersécurité ? Rejoignez notre équipe et contribuez à renforcer la
+        sécurité numérique en Afrique.
+      </p>
+      <div class="join-buttons">
+        <button mat-raised-button color="primary">Nous rejoindre</button>
+        <button mat-outlined-button>Formations disponibles</button>
+      </div>
+    </div>
+  </section>
+</div>

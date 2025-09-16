@@ -1,0 +1,52 @@
+<mat-toolbar class="header-toolbar">
+  <div class="toolbar-content">
+    <div class="logo-section">
+      <a routerLink="/" class="logo-link">
+        <img src="/Opentech_logo_icons.jpg" alt="OpenTech Logo" class="logo-image" />
+        <span class="logo-text">OpenTech</span>
+      </a>
+    </div>
+
+    <nav class="nav-menu">
+      <a
+        mat-button
+        routerLink="/"
+        routerLinkActive="active"
+        [routerLinkActiveOptions]="{ exact: true }"
+      >
+        Accueil
+      </a>
+
+      <button mat-button [matMenuTriggerFor]="departmentsMenu">
+        Départements
+        <mat-icon>keyboard_arrow_down</mat-icon>
+      </button>
+      <mat-menu #departmentsMenu="matMenu">
+        <a mat-menu-item routerLink="/departments/data-ai">Data & IA</a>
+        <a mat-menu-item routerLink="/departments/cybersecurity">Cybersécurité</a>
+        <a mat-menu-item routerLink="/departments/robotics-iot">Robotique & IoT</a>
+        <a mat-menu-item routerLink="/departments/cloud">Cloud Computing</a>
+        <a mat-menu-item routerLink="/departments/digital">Vulgarisation Numérique</a>
+      </mat-menu>
+
+      <button mat-button [matMenuTriggerFor]="programsMenu">
+        Programmes
+        <mat-icon>keyboard_arrow_down</mat-icon>
+      </button>
+      <mat-menu #programsMenu="matMenu">
+        <a mat-menu-item routerLink="/programs/academy">Academy</a>
+        <a mat-menu-item routerLink="/programs/shareit">ShareIt</a>
+        <a mat-menu-item routerLink="/programs/techtour">TechTour</a>
+        <a mat-menu-item routerLink="/programs/webinars">Webinaires</a>
+      </mat-menu>
+
+      <a mat-button routerLink="/about" routerLinkActive="active">À propos</a>
+      <a mat-button routerLink="/contact" routerLinkActive="active">Contact</a>
+    </nav>
+
+    <div class="auth-section">
+      <a mat-button routerLink="/login">Connexion</a>
+      <a mat-raised-button color="primary" routerLink="/register">Inscription</a>
+    </div>
+  </div>
+</mat-toolbar>

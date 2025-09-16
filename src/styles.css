@@ -1,0 +1,63 @@
+/* Charte graphique OpenTech */
+:root {
+  --primary-color: #1e264a; /* Bleu foncé */
+  --secondary-color: #ec691b; /* Orange */
+  --accent-color: #ffffff; /* Blanc */
+  --text-color: #333333; /* Texte principal */
+  --light-bg: #f8f9fa; /* Arrière-plan clair */
+  --shadow: 0 4px 16px rgba(30, 38, 74, 0.1);
+}
+
+/* You can add global styles to this file, and also import other style files */
+
+html,
+body {
+  height: 100%;
+}
+body {
+  margin: 0;
+  font-family: Roboto, 'Helvetica Neue', sans-serif;
+  color: var(--text-color);
+}
+
+/* Styles globaux pour la cohérence */
+.btn-primary {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+}
+
+.btn-secondary {
+  background-color: var(--secondary-color) !important;
+  border-color: var(--secondary-color) !important;
+}
+
+.text-primary {
+  color: var(--primary-color) !important;
+}
+
+.text-secondary {
+  color: var(--secondary-color) !important;
+}
+
+.bg-primary {
+  background-color: var(--primary-color) !important;
+}
+
+.bg-secondary {
+  background-color: var(--secondary-color) !important;
+}
+
+/* Override Material Design colors */
+.mat-mdc-raised-button.mat-primary {
+  --mdc-protected-button-container-color: var(--primary-color);
+  --mdc-protected-button-label-text-color: var(--accent-color);
+}
+
+.mat-mdc-outlined-button.mat-primary {
+  --mdc-outlined-button-outline-color: var(--primary-color);
+  --mdc-outlined-button-label-text-color: var(--primary-color);
+}
+
+.mat-mdc-button.mat-primary {
+  --mdc-text-button-label-text-color: var(--primary-color);
+}
